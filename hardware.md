@@ -6,9 +6,12 @@
 
 2) MPU6050 (if the IMU is rated to 3.3V you will need a logic level converter )
   
-**MPU6050**
+**MPU6050**  
+![MPU6050](https://github.com/IdoGuzi/DIY_VR/blob/main/photos/MPU6050jpg.jpg)
 
-**logic level converter**
+**logic level converter**  
+![llc](https://github.com/IdoGuzi/DIY_VR/blob/main/photos/llc.jpg)
+
 
 3) USB cable that can transfer date( not all USB cables transfer data )
 
