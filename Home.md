@@ -11,3 +11,4 @@
  ###  Software (driver) – converting data to a game format.
 
 ***
+### For installation guide [click here](https://github.com/IdoGuzi/DIY_VR/wiki/Installation-guide)
