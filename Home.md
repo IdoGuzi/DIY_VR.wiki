@@ -12,10 +12,6 @@
 
 ***
 
-## Things that you need basic knowledge in , in case you want to change things in the driver 
-???
-??
-??
 
 ***
 
