@@ -3,7 +3,7 @@
 
 
 ## Things that you need for making the VR headset
- ###  Hardware :-
+ ###  [Hardware](https://github.com/IdoGuzi/DIY_VR/wiki/Hardware) :-
    1. monitor
    2. 3d orientation sensor.(we used MPU6050)
  ###   Firmware :- 
