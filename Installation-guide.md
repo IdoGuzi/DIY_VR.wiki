@@ -10,4 +10,4 @@ in here change the "port" to the one you are using .(instead of "COM4" ).
 4) copy the "sample" file in our repository. 
 5) If you are using steamVR ,go to steam file in your program file -> steamapps -> common -> SteamVR -> drivers . 
 6) paste the "sample" file in the drivers folder from the path in step 4 .
-(you can change our driver name from "sample" to any name you want ,but don't name it as one of the existing drivers in steamVR drivers folder ) 
+ 
