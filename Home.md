@@ -13,4 +13,4 @@
   2) Upload the "firmware.ino" file to the arduino
  
 ### [Assembling the HMD](https://github.com/IdoGuzi/Final_Project_VR/wiki/Assembling-the-HMD)  
-### For installation guide [click here](https://github.com/IdoGuzi/DIY_VR/wiki/Installation-guide)
+###  [For installation guide](https://github.com/IdoGuzi/DIY_VR/wiki/Installation-guide)
