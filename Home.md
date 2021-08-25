@@ -1,4 +1,4 @@
-# Welcome to the DIY_VR wiki!
+# Welcome to the Final Project VR wiki!
 
 
 
@@ -8,12 +8,9 @@
    2. monitor  
    3. case  
 
-  
-
- ###   Firmware :- 
-   arduino transferring and receiving hardware data and game data 
- ###  Software (driver) – converting data to a game format.
-
-***
-### Assembling the HMD  
+ ###   Firmware :-  
+  1) install arduino IDE  
+  2) Upload the "firmware.ino" file to the arduino
+ 
+### [Assembling the HMD](https://github.com/IdoGuzi/Final_Project_VR/wiki/Assembling-the-HMD)  
 ### For installation guide [click here](https://github.com/IdoGuzi/DIY_VR/wiki/Installation-guide)
