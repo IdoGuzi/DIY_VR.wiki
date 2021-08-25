@@ -8,7 +8,7 @@
    2. monitor  
    3. case  
 
-     ### assembling the HMD
+   ### assembling the HMD
 
  ###   Firmware :- 
    arduino transferring and receiving hardware data and game data 
