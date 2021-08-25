@@ -35,4 +35,10 @@ You can buy any case you can afford ,we bought a cheap one and it did the job.
 
 ![case 1](https://github.com/IdoGuzi/DIY_VR/blob/main/photos/case1.jpeg)    
 
-![case 1](https://github.com/IdoGuzi/DIY_VR/blob/main/photos/case1.jpeg)   
+![case 2](https://github.com/IdoGuzi/DIY_VR/blob/main/photos/case2.jpeg)
+
+![case 3](https://github.com/IdoGuzi/DIY_VR/blob/main/photos/case3.jpeg)   
+
+![case 4](https://github.com/IdoGuzi/DIY_VR/blob/main/photos/case4.jpeg)   
+
+![case 5](https://github.com/IdoGuzi/DIY_VR/blob/main/photos/case5.jpeg)      
