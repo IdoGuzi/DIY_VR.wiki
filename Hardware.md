@@ -1,5 +1,7 @@
 ## Parts you need to create the project
 
+### 1)3D orientation sensor.(we used MPU6050)
+
 1) Arduino nano (clone will work as well).
 
 ![A000005_featured_2](https://user-images.githubusercontent.com/57416873/121043843-a96a6280-c7bd-11eb-87bf-1cd4f08b870d.jpg)
@@ -23,3 +25,14 @@
 ### if logic level converter is not needed ,here how you connect .
 
 ![5V circuit](https://github.com/IdoGuzi/DIY_VR/blob/main/photos/5v.png)
+
+### 2) monitor 
+ we used 5inch monitor that we bought local electronics store, the size of the monitor depends on your case size that you are using.
+
+![monitor](https://github.com/IdoGuzi/DIY_VR/blob/main/photos/monitor.jpg)
+### 3) The case
+You can buy any case you can afford ,we bought a cheap one and it did the job.
+
+![case 1](https://github.com/IdoGuzi/DIY_VR/blob/main/photos/case1.jpeg)    
+
+![case 1](https://github.com/IdoGuzi/DIY_VR/blob/main/photos/case1.jpeg)   
