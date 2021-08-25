@@ -6,7 +6,9 @@
  ###  [Hardware](https://github.com/IdoGuzi/DIY_VR/wiki/Hardware) :-
    1. 3d orientation sensor.(we used MPU6050)
    2. monitor  
-   3. case
+   3. case  
+
+     ### assembling the HMD
 
  ###   Firmware :- 
    arduino transferring and receiving hardware data and game data 
